@@ -93,7 +93,7 @@ In case the code doesn't work or your project is of bigger scale, please refer t
 
 In case you were not able to carry out your project with the free scraper, you may use Oxylabs API instead. 
 
-In this section of the guide, we’re going to demonstrate how to scrape public data from **flight pages** and generate **search results** with Python and [Oxylabs Google Flights API](https://oxylabs.io/products/scraper-api/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877) (a part of Web Scraper API). To use the Oxylabs API, you'll need an **active subscription**, available [via the self-service dashboard](https://dashboard.oxylabs.io/). To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+In this section of the guide, we’re going to demonstrate how to scrape public data from **flight pages** and generate **search results** with Python and [Oxylabs Google Flights API](https://oxylabs.io/products/scraper-api/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877) (a part of Web Scraper API). To use the Oxylabs API, you'll need an **active subscription**, available [via the self-service dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877). To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 We’ll gather all sorts of data, including **price**, **flight time**, and **airline name**.
 
