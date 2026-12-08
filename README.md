@@ -23,7 +23,24 @@
      + [Getting the flight time](#getting-the-flight-time)
      + [Getting the airline name](#getting-the-airline-name)
      + [Final result](#final-result)
+  * [What is Google Flights scraping?](#what-is-google-flights-scraping)
+  * [Practical use cases](#practical-use-cases)
+  * [Why choose Oxylabs?](#why-choose-oxylabs)
+  * [FAQ](#faq)
+  * [Learn more](#learn-more)
+  * [Contacts](#contacts)
 
+
+## What is Google Flights scraping?
+
+Scraping Google Flights means collecting the fare data a search returns — price, departure and
+arrival times, and the operating airline — for routes and dates you choose, so you can compare them
+over time instead of re-running a search by hand.
+
+The page makes that harder than it sounds. Results are rendered by JavaScript, the markup changes,
+and the same route costs different amounts depending on where the request appears to come from. This
+repository takes both routes to the data: a free scraper you run yourself, and the same job through
+an API that handles rendering and access for you.
 
 ## Free Google Flights Scraper
 
@@ -89,6 +106,8 @@ Here's an example of how the data can look like:
 
 In case the code doesn't work or your project is of bigger scale, please refer to the second part of the tutorial. There, we showcase how to scrape public data with Oxylabs Scraper API.
 
+> **About this section:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877) instead.
+
 ## Scrape public Google Flights data with Oxylabs API 
 
 In case you were not able to carry out your project with the free scraper, you may use Oxylabs API instead. 
@@ -99,12 +118,12 @@ We’ll gather all sorts of data, including **price**, **flight time**, and **ai
 
 Head to our blog to see the [complete article](https://oxylabs.io/blog/how-to-scrape-google-flights?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877) with in-depth explanations and images for a visual reference.
 
-- [1. Installing prerequisite libraries](#1-installing-prerequisite-libraries)
-- [2. Creating core structure](#2-creating-core-structure)
-- [3. Getting the price](#3-getting-the-price)
-- [4. Getting the flight time](#4-getting-the-flight-time)
-- [5. Getting the airline name](#5-getting-the-airline-name)
-- [6. Final result](#6-final-result)
+- [1. Installing prerequisite libraries](#installing-prerequisite-libraries)
+- [2. Creating core structure](#creating-core-structure)
+- [3. Getting the price](#getting-the-price)
+- [4. Getting the flight time](#getting-the-flight-time)
+- [5. Getting the airline name](#getting-the-airline-name)
+- [6. Final result](#final-result)
 
 ## Installing prerequisite libraries
 
@@ -400,3 +419,60 @@ By employing Python and Oxylabs Web Scraper API, you can easily deal with the dy
 
 Read More Google Scraping Related Repositories: [Google Sheets for Basic Web Scraping](https://github.com/oxylabs/web-scraping-google-sheets), [Google Play Scraper](https://github.com/oxylabs/google-play-scraper), [How To Scrape Google Jobs](https://github.com/oxylabs/how-to-scrape-google-jobs), [Google News Scrpaer](https://github.com/oxylabs/google-news-scraper), [How to Scrape Google Scholar](https://github.com/oxylabs/how-to-scrape-google-scholar), [How To Scrape Google Images](https://github.com/oxylabs/how-to-scrape-google-images), [Scrape Google Search Results](https://github.com/oxylabs/scrape-google-python), [Scrape Google Trends](https://github.com/oxylabs/how-to-scrape-google-trends)
 
+## Practical use cases
+
+| Use case | What you collect |
+| --- | --- |
+| Fare tracking on a route | Price per day for one origin and destination pair |
+| Price-drop alerts | The same search on a schedule, compared against the last run |
+| Market research on a corridor | Airlines, times and prices across a date range |
+| Travel-agency pricing | Competing fares for the itineraries you sell |
+| Regional price differences | The same route scraped from several countries |
+| Schedule and connection analysis | Flight times and stops, for route planning |
+
+## Why choose Oxylabs?
+
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
+- **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+## FAQ
+
+### Is scraping Google Flights legal?
+
+Collecting publicly available data is generally permitted, but the target's terms and the nature of
+the data both matter. Nothing here touches private or personal information. When a project is
+commercially important, take legal advice on your specific case.
+
+### Why does the price differ between runs?
+
+Fares move constantly, and they also depend on where the request appears to come from. That is why
+the API route sets a location explicitly rather than leaving it to chance.
+
+### Do I need an API for this?
+
+No — the free scraper above works. An API matters when the job has to keep working unattended: it
+takes care of rendering, access and retries, which is where a self-run scraper usually fails first.
+
+### Which fields can I extract?
+
+The guide covers price, flight time and airline name, and the same selector approach extends to
+anything else the results page renders.
+
+### Why is my scraper suddenly returning nothing?
+
+Almost always a markup change or a blocked request. Check the raw HTML you actually received before
+rewriting the selectors — an access page and a layout change look identical from the parser's side.
+
+## Learn more
+
+- [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877)
+- [Pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877)
+- [Integrations and code examples](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877)
+- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
