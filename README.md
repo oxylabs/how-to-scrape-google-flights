@@ -1,6 +1,6 @@
 # How to Scrape Google Flights with Python
 
-[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/5-scrape-google-flights.png)](https://oxylabs.io/products/scraper-api/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&utm_campaign=banner&groupid=877)
+[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/5-scrape-google-flights.png)](https://oxylabs.io/products/web-api/scrape/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -112,7 +112,7 @@ In case the code doesn't work or your project is of bigger scale, please refer t
 
 In case you were not able to carry out your project with the free scraper, you may use Oxylabs API instead. 
 
-In this section of the guide, we’re going to demonstrate how to scrape public data from **flight pages** and generate **search results** with Python and [Oxylabs Google Flights API](https://oxylabs.io/products/scraper-api/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877) (a part of Web Scraper API). To use the Oxylabs API, you'll need an **active subscription**, available [via the self-service dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877). To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+In this section of the guide, we’re going to demonstrate how to scrape public data from **flight pages** and generate **search results** with Python and [Oxylabs Google Flights API](https://oxylabs.io/products/web-api/scrape/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877) (a part of Web Scraper API). To use the Oxylabs API, you'll need an **active subscription**, available [via the self-service dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877). To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 We’ll gather all sorts of data, including **price**, **flight time**, and **airline name**.
 
@@ -133,7 +133,7 @@ pip install bs4
 
 ## Creating core structure
 
-To start off, let’s create a function that will take a URL as a parameter, scrape that URL with [Google Flights API](https://oxylabs.io/products/scraper-api/serp/google/flights?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877) and return the scraped HTML:
+To start off, let’s create a function that will take a URL as a parameter, scrape that URL with [Google Flights API](https://oxylabs.io/products/web-api/scrape/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-flights&groupid=877) and return the scraped HTML:
 
 ```python
 def get_flights_html(url):
